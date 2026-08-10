@@ -455,6 +455,14 @@ images:
     sourceRepository: github.com/gardener/vpn2
     repository: europe-docker.pkg.dev/gardener-project/releases/gardener/vpn-client
     tag: "0.53.1"
+  - name: udp-proxy
+    sourceRepository: github.com/gardener/udpmux
+    repository: europe-docker.pkg.dev/gardener-project/releases/gardener/udp-proxy
+    tag: "0.1.4"
+  - name: udp-mux
+    sourceRepository: github.com/gardener/udpmux
+    repository: europe-docker.pkg.dev/gardener-project/releases/gardener/udp-mux
+    tag: "0.1.4"
   - name: coredns
     sourceRepository: github.com/coredns/coredns
     repository: registry.k8s.io/coredns/coredns

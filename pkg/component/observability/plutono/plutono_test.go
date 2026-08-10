@@ -797,7 +797,7 @@ status: {}
 				})
 
 				It("should successfully deploy all resources", func() {
-					checkDeployedResources("plutono-dashboards", 24)
+					checkDeployedResources("plutono-dashboards", 25)
 				})
 
 				Context("w/ Vali is removed", func() {
@@ -830,7 +830,7 @@ status: {}
 					})
 
 					It("should successfully deploy all resources", func() {
-						checkDeployedResources("plutono-dashboards", 28)
+						checkDeployedResources("plutono-dashboards", 29)
 					})
 				})
 			})
